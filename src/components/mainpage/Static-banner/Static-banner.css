@@ -1,0 +1,60 @@
+.static-banner {
+    width: 100%;
+    margin: 2rem 0;
+  }
+  
+  .static-banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .banner-img-container {
+    width: 70%;
+    margin: auto;
+    position: relative;
+  }
+  .banner-content {
+    position: absolute;
+    top: 15%;
+    left: 4%;
+    color: #0a0a0a;
+  }
+
+  .banner-p {
+    font-size: 14px;
+    margin-bottom: 0;
+    padding-bottom: 10px;
+    color: #333333;
+  }
+  .discount-off {
+    color:#ea3a3c;
+    margin-right: 5px;
+  }
+  .banner-title,.banner-subtitle{
+    font-weight: 400;
+    font-size: 36px;
+    letter-spacing: -0.025em;
+    margin-bottom: 0;
+    padding-bottom: 10px;
+    font-family: "Lato", sans-serif;
+    color: #333333;
+    line-height: 1;
+}
+.banner-price{
+    margin-bottom: 0;
+    padding-bottom: 35px;
+    font-family: "Lato", sans-serif;
+    color: #595959;
+}
+.price-highlight{
+    font-size: 24px;
+    color: #ea3a3c;
+    font-weight: 500;
+}
+.banner-button{
+    background-color: #be8658;
+    width: 50%;
+    height: 56px;
+    color:white;
+    text-transform: uppercase;
+}

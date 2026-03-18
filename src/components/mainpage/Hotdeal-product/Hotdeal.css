@@ -1,0 +1,280 @@
+.hotdeal-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    font-family: "Lato", sans-serif;
+  }
+  
+  .hotdeal-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .hotdeal-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: rgb(51, 51, 51);
+  }
+  
+  .hotdeal-tabs-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .hotdeal-tabs  {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .hotdeal-tab-btn{
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #595959; 
+    background-color: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .hotdeal-tab-btn:hover,
+  .hotdeal-tab-btn.active{
+    color: rgb(190, 134, 88);
+  }
+  
+  .hotdeal-nav-buttons .hotdeal-nav-btn {
+    color: #1a1a1a;
+    background-color: transparent;
+    font-size: 2.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .hotdeal-nav-btn:hover{
+    color: rgb(190, 134, 88);
+  }
+  
+  .hotdeal-products-wrapper {
+    overflow: hidden;
+  }
+  
+  .hotdeal-products-grid {
+    display: flex;
+    gap: 1rem;
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .hotdeal-card {
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    overflow: hidden;
+    flex: 0 0 23.7% !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .hotdeal-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border: 1px solid rgb(205,165,87);
+  }
+  
+  .hotdeal-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+  
+  .hotdeal-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 3px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    color: #fff;
+    z-index: 2;
+  }
+  
+  .hotdeal-label.brown { background: rgb(168,116,26); }
+  .hotdeal-label.red { background: red; }
+  
+  .hotdeal-image {
+    width: 90%;
+    margin-top: 6px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+  }
+  
+  .hotdeal-card:hover .hotdeal-image {
+    transform: scale(1.05);
+  }
+  
+  .hotdeal-hover-icons {
+    display: flex;
+    justify-content: center;
+    opacity: 0;
+    gap: 3px;
+  }
+  
+  .hotdeal-card:hover .hotdeal-hover-icons {
+    opacity: 1;
+  }
+  
+  .hotdeal-hover-icons button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .hotdeal-hover-icons button:hover {
+    background-color: rgb(205,165,87);
+    color: #fff;
+  }
+  
+  .hotdeal-info {
+    margin-top: 10px;
+    margin-left: 15px;
+    font-weight: 500;
+  }
+  
+  .hotdeal-title-card {
+    font-size: 16px;
+    color: #595959;
+    line-height: 1;
+    font-weight: 700;
+    font-family: 'Lato', serif;
+  }
+  .hotdeal-title-card:hover{
+    color: rgb(190, 134, 88);
+      }
+  .hotdeal-current-price {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(89, 89, 89);
+    font-family: 'Lato', serif
+  }
+  
+  .hotdeal-rating {
+    display: flex;
+    gap: 0.2rem;
+    margin-bottom: 22px;
+  }
+  /* Add this to your main CSS file or each component's CSS */
+
+.cart-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  z-index: 9999;
+  animation: slideInRight 0.3s ease-out;
+  font-weight: 500;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+  
+  /* Responsive adjustments */
+  @media (max-width: 1024px) { .hotdeal-card { flex: 0 0 33.33%; } }
+  @media (max-width: 768px)  { .hotdeal-card { flex: 0 0 50%; } }
+  @media (max-width: 480px)  { .hotdeal-card { flex: 0 0 100%; } }
+  /* Wishlist icon styles */
+.hotdeal-hover-icons button[aria-label="Add to Wishlist"] {
+  color: #ff6b6b;  /* Heart color */
+  transition: all 0.3s ease;
+}
+
+.hotdeal-hover-icons button[aria-label="Add to Wishlist"]:hover {
+  transform: scale(1.1);
+  color: #ff4757;  /* Darker red on hover */
+}
+
+.hotdeal-hover-icons button[aria-label="Add to Wishlist"].in-wishlist {
+  color: #ff4757;  /* Filled heart color when in wishlist */
+}
+
+.hotdeal-hover-icons button[aria-label="Add to Wishlist"] svg {
+  transition: all 0.3s ease;
+}/* Hotdeal Price Row */
+.hotdeal-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 10px 8px 0;  /* Right margin for spacing */
+}
+
+/* Heart icon styling - matching other icons */
+.hotdeal-heart {
+  cursor: pointer;
+  color: #999;  /* Default gray like other icons */
+  font-size: 22px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  line-height: 1;
+  margin-right: 8px;  /* Space from right border */
+}
+
+.hotdeal-heart:hover {
+  color: rgb(205, 165, 87);  /* Brand color on hover - matching other icons */
+  transform: scale(1.1);
+}
+
+/* Optional: Active state when in wishlist */
+.hotdeal-heart.active {
+  color: rgb(205, 165, 87);  /* Brand color when active */
+}
+
+/* Update hotdeal-info padding */
+.hotdeal-info {
+  margin-top: 10px;
+  margin-left: 15px;
+  margin-right: 5px;  /* Add right margin */
+  font-weight: 500;
+}
+
+/* Ensure card has proper padding */
+.hotdeal-card {
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  overflow: hidden;
+  flex: 0 0 23.7% !important;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding-bottom: 10px;  /* Add bottom padding */
+}
+
+/* Remove any conflicting heart styles from previous code */
+.hotdeal-hover-icons button[aria-label="Add to Wishlist"] {
+  /* These styles are for hover icons, not the price row heart */
+  color: #ff6b6b;
+}
+
+/* Make sure the price row heart doesn't get affected by hover icons */
+.hotdeal-price-row .hotdeal-heart {
+  /* Independent styling */
+}

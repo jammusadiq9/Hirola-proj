@@ -1,0 +1,20 @@
+.threebanner-section {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  .threebanner-card {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+
+  }
+  
+  .threebanner-img {
+    max-width: 100%;
+
+
+  }
+  

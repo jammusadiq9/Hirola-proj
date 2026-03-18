@@ -1,0 +1,316 @@
+.new-product-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  font-family: "Lato", sans-serif;
+}
+
+.new-product-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.new-product-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 24px;
+  color: rgb(51, 51, 51);
+  font-family: Lato, sans-serif;
+}
+
+.new-product-tabs-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.new-product-tabs  {
+  margin-right: 8px;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: 0.3s;
+  display: flex;
+  gap: 12px;
+}
+.new-product-tab-btn{
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #595959; 
+  background-color: transparent;
+}
+
+.new-product-tab-btn:hover{
+  color:rgb(190, 134, 88) ;
+}
+.new-product-tab-btn.active{
+  color:rgb(190, 134, 88);
+}
+
+.new-product-nav-buttons .new-product-nav-btn {
+  color: #1a1a1a;
+  background-color: transparent;
+  font-size: 2.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Lato', serif;
+  width: 0%;
+
+}
+.new-product-nav-btn:hover{
+  color: rgb(190, 134, 88);
+}
+
+.new-product-products-wrapper {
+  overflow: hidden;
+}
+
+.new-product-products-grid {
+  display: flex;
+  gap: 1rem;
+  transition: transform 0.5s ease-in-out;
+}
+
+.new-product-card {
+  background-color: #FFFFFF;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  flex: 0 0 calc((100% - 4rem) / 5);
+  min-width: 0;
+  box-sizing: border-box;
+  flex:0 0 18.8% !important;
+}
+
+.new-product-card:hover {
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgb(205, 165, 87);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  flex: 0 0 calc((100% - 4rem) / 5);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.new-product-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.new-product-label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 4px;
+  color: #fff;
+  z-index: 2;
+}
+
+.new-product-label.brown {
+  background: rgb(168, 116, 26);
+}
+
+.new-product-label.red {
+  background: red;
+}
+
+.new-product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.new-product-card:hover .new-product-image {
+  transform: scale(1.05);
+}
+
+/* Hover icons (quick view / add to cart) */
+.new-product-hover-icons {
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  gap: 3px;
+}
+
+.new-product-card:hover .new-product-hover-icons {
+  opacity: 1;
+}
+
+.new-product-hover-icons button {
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(255,255,255,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.new-product-hover-icons button:hover {
+  background-color: rgb(205,165,87);
+  color: #fff;
+}
+
+.product-hover-icons svg {
+  width: 20px;
+  height: 20px;
+  color: #000;
+}
+
+.new-product-info {
+  font-family: 'Lato', serif;
+  margin-top: 10px;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+.new-product-title-card {
+  font-size: 16px;
+  color: #595959;
+  line-height: 1;
+  font-weight: 700;
+  font-family: 'Lato', serif;
+}
+.new-product-title-card:hover{
+  color: rgb(190, 134, 88);
+    }
+.new-product-current-price {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgb(89, 89, 89);
+  font-family: 'Lato', serif
+}
+.new-product-rating {
+  display: flex;
+    gap: 0.2rem;
+    margin-bottom: 22px;
+}
+/* Add this to your main CSS file or each component's CSS */
+
+.cart-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  z-index: 9999;
+  animation: slideInRight 0.3s ease-out;
+  font-weight: 500;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .new-product-card {
+    flex: 0 0 33.33%;
+  }
+}
+
+@media (max-width: 768px) {
+  .new-product-card {
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  .new-product-card {
+    flex: 0 0 100%;
+  }
+}
+/* Price Row with Heart */
+.new-product-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 10px 8px 0;
+  width: 100%;
+}
+
+/* Heart icon styling */
+.new-product-heart {
+  cursor: pointer;
+  color: #999;
+  font-size: 22px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  line-height: 1;
+  margin-right: 8px;
+}
+
+.new-product-heart:hover {
+  color: rgb(205, 165, 87);
+  transform: scale(1.1);
+}
+
+/* Optional: Active state */
+.new-product-heart.active {
+  color: rgb(205, 165, 87);
+}
+
+/* Update product info padding */
+.new-product-info {
+  font-family: 'Lato', serif;
+  margin-top: 10px;
+  margin-left: 15px;
+  margin-right: 5px;
+  font-weight: 500;
+}
+
+/* Adjust current price if needed */
+.new-product-current-price {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgb(89, 89, 89);
+  font-family: 'Lato', serif;
+}
+
+/* Make sure card has proper padding */
+.new-product-card {
+  background-color: #FFFFFF;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  flex: 0 0 18.8% !important;
+  min-width: 0;
+  box-sizing: border-box;
+  padding-bottom: 10px;
+}
+
+.new-product-card:hover {
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgb(205, 165, 87);
+}

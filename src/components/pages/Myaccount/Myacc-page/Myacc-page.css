@@ -1,0 +1,148 @@
+.account-wrapper {
+    max-width: 1200px;
+    margin: 60px auto;
+    display: flex;
+    gap: 40px;
+    color: black;
+  }
+  
+  /* SIDEBAR */
+  .account-sidebar {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .account-sidebar button {
+    padding: 15px;
+    border: none;
+    text-align: left;
+    background-color: #5f5f5f;
+    color: white;
+    font-weight: 600;
+    border-bottom: 1px solid #4a4a4a;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .account-sidebar button:hover {
+    background-color: #d4a04a;
+  }
+  
+  .account-sidebar button.active {
+    background-color: #d4a04a;
+  }
+  
+  /* CONTENT */
+  .account-content {
+    flex: 1;
+    border: 1px solid #e0e0e0;
+    padding: 30px;
+    background: #fff;
+  }
+  
+  /* ORDERS */
+  .orders-table table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .orders-table th,
+  .orders-table td {
+    text-align: left;
+    padding: 12px 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .orders-table th {
+    font-weight: 600;
+    background-color: #f9f9f9;
+  }
+  
+  .view-btn {
+    background-color: #d4a04a;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 3px;
+  }
+  
+  .view-btn:hover {
+    background-color: #b3863c;
+  }
+  
+  /* ADDRESS */
+  .address-note {
+    margin-bottom: 20px;
+    color: #666;
+  }
+  
+  .address-boxes {
+    display: flex;
+    gap: 40px;
+  }
+  
+  .address-card {
+    flex: 1;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    background: #fafafa;
+  }
+  
+  .address-card h3 {
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  
+  /* ACCOUNT DETAILS FORM */
+  .account-details-form {
+    max-width: 800px;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    flex: 1;
+  }
+  
+  .form-group.full {
+    width: 100%;
+  }
+  
+  .form-group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  
+  .form-group input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .form-group input:focus {
+    border-color: #d4a04a;
+  }
+  
+  .save-btn {
+    background-color: #5f5f5f;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .save-btn:hover {
+    background-color: #d4a04a;
+  }

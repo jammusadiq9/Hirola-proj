@@ -1,0 +1,318 @@
+.trending-product-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    font-family: "Lato", sans-serif;
+  }
+  
+  .trending-product-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .trending-product-title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    color: rgb(51, 51, 51);
+    font-family: Lato, sans-serif;
+  }
+  
+  .trending-product-tabs-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .trending-product-tabs  {
+    margin-right: 8px;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: 0.3s;
+    display: flex;
+    gap: 12px;
+  }
+  
+  .trending-product-tab-btn{
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #595959; 
+    background-color: transparent;
+  }
+  
+  .trending-product-tab-btn:hover{
+    color:rgb(190, 134, 88) ;
+  }
+  .trending-product-tab-btn.active{
+    color:rgb(190, 134, 88);
+  }
+  
+  .trending-product-nav-buttons .trending-product-nav-btn {
+    color: #1a1a1a;
+    background-color: transparent;
+    font-size: 2.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Lato', serif;
+    width: 0%;
+  }
+  .trending-product-nav-btn:hover{
+    color: rgb(190, 134, 88);
+  }
+  
+  .trending-product-products-wrapper {
+    overflow: hidden;
+  }
+  
+  .trending-product-products-grid {
+    display: flex;
+    gap: 1rem;
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .trending-product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    flex: 0 0 calc((100% - 4rem) / 5);
+    min-width: 0;
+    box-sizing: border-box;
+    flex:0 0 18.8% !important;
+  }
+  
+  .trending-product-card:hover {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgb(205, 165, 87);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    flex: 0 0 calc((100% - 4rem) / 5);
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  
+  .trending-product-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+  
+  .trending-product-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 3px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    color: #fff;
+    z-index: 2;
+  }
+  
+  .trending-product-label.brown {
+    background: rgb(168, 116, 26);
+  }
+  
+  .trending-product-label.red {
+    background: red;
+  }
+  
+  .trending-product-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+  }
+  
+  .trending-product-card:hover .trending-product-image {
+    transform: scale(1.05);
+  }
+  
+  /* Hover icons */
+  .trending-product-hover-icons {
+    display: flex;
+    justify-content: center;
+    opacity: 0;
+    gap: 3px;
+  }
+  
+  .trending-product-card:hover .trending-product-hover-icons {
+    opacity: 1;
+  }
+  
+  .trending-product-hover-icons button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .trending-product-hover-icons button:hover {
+    background-color: rgb(205,165,87);
+    color: #fff;
+  }
+  
+  .product-hover-icons svg {
+    width: 20px;
+    height: 20px;
+    color: #000;
+  }
+  
+  .trending-product-info {
+    font-family: 'Lato', serif;
+    margin-top: 10px;
+    margin-left: 15px;
+    font-weight: 500;
+  }
+  
+  .trending-product-title-card {
+    font-size: 16px;
+    color: #595959;
+    line-height: 1;
+    font-weight: 700;
+    font-family: 'Lato', serif;
+    
+
+  }
+  .trending-product-title-card:hover{
+color: rgb(190, 134, 88);
+  }
+  
+  .trending-product-current-price {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(89, 89, 89);
+    font-family: 'Lato', serif;
+  }
+  
+  .trending-product-rating {
+    display: flex;
+    gap: 0.2rem;
+    margin-bottom: 22px;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 1024px) {
+    .trending-product-card {
+      flex: 0 0 33.33%;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .trending-product-card {
+      flex: 0 0 50%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .trending-product-card {
+      flex: 0 0 100%;
+    }
+  }
+  /* Add this at the end of your Trending-product.css file */
+
+.cart-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  z-index: 9999;
+  animation: slideInRight 0.3s ease-out;
+  font-weight: 500;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+/* Price Row with Heart */
+.trending-product-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 10px 8px 0;
+}
+
+/* Heart icon styling */
+.trending-product-heart {
+  cursor: pointer;
+  color: #999;
+  font-size: 22px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  line-height: 1;
+  margin-right: 8px;
+}
+
+.trending-product-heart:hover {
+  color: rgb(205, 165, 87);
+  transform: scale(1.1);
+}
+
+/* Optional: Active state */
+.trending-product-heart.active {
+  color: rgb(205, 165, 87);
+}
+
+/* Update info padding */
+.trending-product-info {
+  font-family: 'Lato', serif;
+  margin-top: 10px;
+  margin-left: 15px;
+  margin-right: 5px;
+  font-weight: 500;
+}
+
+/* Ensure card has proper padding */
+.trending-product-card {
+  background-color: #FFFFFF;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  flex: 0 0 18.8% !important;
+  min-width: 0;
+  box-sizing: border-box;
+  padding-bottom: 10px;
+}
+
+.trending-product-card:hover {
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgb(205, 165, 87);
+}
+
+/* Keep existing hover icons styling */
+.trending-product-hover-icons button:hover {
+  background-color: rgb(205,165,87);
+  color: #fff;
+}

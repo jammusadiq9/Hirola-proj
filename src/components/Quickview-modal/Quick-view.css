@@ -1,0 +1,164 @@
+.quickview-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.quickview-modal {
+  background: #fff;
+  padding: 30px 20px 20px;
+  width: 450px;
+  max-width: 90%;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.quickview-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.quickview-close-btn:hover {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.quickview-img {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.quickview-modal h3 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #333;
+}
+
+.quickview-price-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.quickview-original-price {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
+
+.quickview-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: rgb(205,165,87);
+  margin: 0;
+}
+
+.quickview-rating {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.quickview-rating .star {
+  color: #ffc107;
+  font-size: 1.1rem;
+}
+
+.quickview-rating .star.filled {
+  color: #ffc107;
+}
+
+.rating-text {
+  margin-left: 5px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.quickview-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.quickview-badge.brown {
+  background: #8B4513;
+  color: white;
+}
+
+.quickview-badge.red {
+  background: #dc3545;
+  color: white;
+}
+
+.quickview-brand {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+.quickview-add-btn {
+  margin: 15px 5px 5px;
+  padding: 10px 30px;
+  background: rgb(205,165,87);
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.quickview-add-btn:hover {
+  background: #c9865a;
+}
+
+/* Scrollbar styling */
+.quickview-modal::-webkit-scrollbar {
+  width: 5px;
+}
+
+.quickview-modal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.quickview-modal::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.quickview-modal::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

@@ -1,0 +1,23 @@
+/* Common styles for all pages */
+.cart-page,
+.about-page,
+.home-page {
+  min-height: calc(100vh - 200px);
+
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Common page section styles */
+.page-section {
+  margin-bottom: 3rem;
+}
+
+.page-section:last-child {
+  margin-bottom: 0;
+}
+
